@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T01:46:57.832Z",
+  "updated": "2026-12-16T16:31:26.339Z",
   "wave": "262",
   "waveLabel": "2026 Release Wave 2",
   "tabs": {
@@ -3853,15 +3853,6 @@
         "isNew": true
       },
       {
-        "title": "Build and manage business processes with Microsoft Copilot Studio",
-        "summary": "Learn how Copilot Studio helps organizations connect agents, workflows, and apps to streamline business processes across teams and systems.\nThe post Build and manage business processes with Microsoft Copilot Studio appeared first on Microsoft Copilot Blog.",
-        "source": "Jason Moore",
-        "product": "Copilot Studio",
-        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
-        "date": "2026-11-18T16:00:00.000Z",
-        "isNew": true
-      },
-      {
         "title": "What’s new in Power Platform: October/November 2026 feature update",
         "summary": "Power Apps Public preview: Build flexible file experiences with modern attachments The new modern attachments control gives makers a Fluent file experience that works inside forms or as a standalone control on a canvas.\nThe post What’s new in Power Platform: October/November 2026 feature update appeared first on Microsoft Power Platform Blog.",
         "source": "Tiffany Treacy",
@@ -3877,15 +3868,6 @@
         "product": "Power BI",
         "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Announcing-the-retirement-of-R-and-Python-visuals-in-Power-BI/ba-p/5400748",
         "date": "2026-11-09T19:00:39.000Z",
-        "isNew": true
-      },
-      {
-        "title": "How the Microsoft Copilot harness in Copilot Studio helps agents finish the job",
-        "summary": "Go inside the Microsoft Copilot harness in Copilot Studio and learn how agents complete complex work while navigating failures and uncertainty.\nThe post How the Microsoft Copilot harness in Copilot Studio helps agents finish the job appeared first on Microsoft Copilot Blog.",
-        "source": "Ben Appleby",
-        "product": "Copilot Studio",
-        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/how-the-microsoft-copilot-harness-in-copilot-studio-helps-agents-finish-the-job/",
-        "date": "2026-11-09T16:30:00.000Z",
         "isNew": true
       },
       {
@@ -3925,15 +3907,6 @@
         "isNew": true
       },
       {
-        "title": "New and improved: Agents that are persistent, agents for customer conversations, and improved maker experience in Microsoft Copilot Studio",
-        "summary": "Discover what’s new in Copilot Studio, October 2026: new capabilities for building persistent agents and connecting workflows, customer interactions, and business data.\nThe post New and improved: Agents that are persistent, agents for customer conversations, and improved maker experience in Microsoft Copilot Studio appeared first on Microsoft Copilot Blog.",
-        "source": "Jason Moore",
-        "product": "Copilot Studio",
-        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-agents-that-are-persistent-agents-for-customer-conversations-and-improved-maker-experience-in-microsoft-copilot-studio/",
-        "date": "2026-11-04T16:30:00.000Z",
-        "isNew": true
-      },
-      {
         "title": "Built by makers: Five years of Power Platform Community Conference",
         "summary": "Five years in, PPCC is still built by makers. Explore the ideas, innovations, and community moments that shaped this year’s event.\nThe post Built by makers: Five years of Power Platform Community Conference appeared first on Microsoft Power Platform Blog.",
         "source": "Bryan Goode",
@@ -3949,15 +3922,6 @@
         "product": "Power Apps",
         "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/28/dataverse-plugin-copilot-cowork/",
         "date": "2026-10-28T20:50:01.000Z",
-        "isNew": true
-      },
-      {
-        "title": "The GitHub Copilot harness in Copilot Studio is now the Microsoft Copilot harness",
-        "summary": "See how the Microsoft Copilot harness is helping Copilot Studio makers build more capable, reliable agents for complex business challenges.\nThe post The GitHub Copilot harness in Copilot Studio is now the Microsoft Copilot harness appeared first on Microsoft Copilot Blog.",
-        "source": "Microsoft Copilot Studio Team",
-        "product": "Copilot Studio",
-        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/the-github-copilot-harness-in-copilot-studio-is-now-the-microsoft-copilot-harness/",
-        "date": "2026-10-28T17:00:00.000Z",
         "isNew": true
       },
       {
@@ -3979,15 +3943,6 @@
         "isNew": true
       },
       {
-        "title": "Introducing the customer conversation harness in Microsoft Copilot Studio",
-        "summary": "Build customer-facing agents in Copilot Studio with a new conversation harness that connects voice, chat, business knowledge, and contact data.\nThe post Introducing the customer conversation harness in Microsoft Copilot Studio appeared first on Microsoft Copilot Blog.",
-        "source": "Omar Aftab",
-        "product": "Copilot Studio",
-        "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/introducing-the-customer-conversation-harness-in-microsoft-copilot-studio/4563954",
-        "date": "2026-10-21T17:30:00.000Z",
-        "isNew": true
-      },
-      {
         "title": "Power BI October 2026 Feature Summary",
         "summary": "Last month, we shared a packed September update alongside the European Microsoft Fabric + SQL Community Conference. Even so, the Power BI team has continued delivering new capabilities, and we didn't want to wait another month to share them.\r\nThis update includes enhancements across Copilot and AI, reporting, and semantic models, helping users create richer reports, streamline workflows, and get more value from their data.\r\n\r\nTable of Contents\r\n\r\nCopilot and AI\r\n\r\nCreate Power BI reports with cu",
         "source": "murray-kp",
@@ -4003,15 +3958,6 @@
         "product": "Power BI",
         "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Databricks-ADBC-connector-for-Power-BI-and-Microsoft-Fabric/ba-p/5369591",
         "date": "2026-10-15T17:00:00.000Z",
-        "isNew": true
-      },
-      {
-        "title": "Delegate shared business processes to agents that are more persistent and proactive with Microsoft Copilot Studio",
-        "summary": "Delegate shared business processes to persistent agents that work across your organization, carry context forward, and improve over time.\nThe post Delegate shared business processes to agents that are more persistent and proactive with Microsoft Copilot Studio appeared first on Microsoft Copilot Blog.",
-        "source": "Jason Moore",
-        "product": "Copilot Studio",
-        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/delegate-shared-business-processes-to-agents-that-are-more-persistent-and-proactive-with-microsoft-copilot-studio/",
-        "date": "2026-10-15T15:05:00.000Z",
         "isNew": true
       },
       {
@@ -4042,24 +3988,6 @@
         "isNew": true
       },
       {
-        "title": "New and improved: Build apps, extend agents, and transform business processes in Microsoft Copilot Studio",
-        "summary": "Discover what's new in Copilot Studio, September 2026: new capabilities that bring apps, workflows, and agents together to transform business processes.\nThe post New and improved: Build apps, extend agents, and transform business processes in Microsoft Copilot Studio appeared first on Microsoft Copilot Blog.",
-        "source": "Jason Moore",
-        "product": "Copilot Studio",
-        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-build-apps-extend-agents-and-transform-business-processes-in-microsoft-copilot-studio/",
-        "date": "2026-10-07T15:30:00.000Z",
-        "isNew": true
-      },
-      {
-        "title": "4 ways to learn how to build with Microsoft Copilot Studio",
-        "summary": "Find your path to Copilot Studio skills with guided learning, hands-on training, community events, and resources for your role and your goals.\nThe post 4 ways to learn how to build with Microsoft Copilot Studio appeared first on Microsoft Copilot Blog.",
-        "source": "Jack Rowbotham",
-        "product": "Copilot Studio",
-        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/4-ways-to-learn-how-to-build-with-microsoft-copilot-studio/",
-        "date": "2026-10-01T15:30:00.000Z",
-        "isNew": true
-      },
-      {
         "title": "Your AI transformation starts with what you’ve already built",
         "summary": "See how Power Apps, Power Platform, and Copilot Studio are helping teams transform ideas into AI-powered business solutions at PPCC 2026.\nThe post Your AI transformation starts with what you’ve already built appeared first on Microsoft Power Platform Blog.",
         "source": "Tiffany Treacy",
@@ -4075,15 +4003,6 @@
         "product": "Power Pages",
         "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/transfer-power-pages-site-ownership-with-self-service/",
         "date": "2026-09-27T19:08:30.000Z",
-        "isNew": true
-      },
-      {
-        "title": "Build where you want, run with confidence: Now Microsoft hosts and manages the code created by Copilot",
-        "summary": "Meet Microsoft Copilot Managed Runtime, an enterprise platform that helps teams build and run apps with security, governance, and IT control.\nThe post Build where you want, run with confidence: Now Microsoft hosts and manages the code created by Copilot appeared first on Microsoft Copilot Blog.",
-        "source": "David Blyth",
-        "product": "Copilot Studio",
-        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-where-you-want-run-with-confidence-now-microsoft-hosts-and-manages-the-code-created-by-copilot/",
-        "date": "2026-09-25T12:00:00.000Z",
         "isNew": true
       },
       {
@@ -4123,6 +4042,24 @@
         "isNew": true
       },
       {
+        "title": "Build apps in Copilot Cowork and Copilot Studio",
+        "summary": "Introducing app building in Copilot Cowork and Copilot Studio. Create full-stack business apps through conversation, grounded in your data.\nThe post Build apps in Copilot Cowork and Copilot Studio appeared first on Microsoft Copilot Blog.",
+        "source": "Ryan Cunningham",
+        "product": "Copilot Studio",
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-apps-in-copilot-cowork-and-copilot-studio/",
+        "date": "2026-09-10T15:00:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "New and improved: GitHub Copilot harness, agent skills, and richer context",
+        "summary": "Explore the latest Copilot Studio updates, including the GitHub Copilot harness and new ways for agents to use skills, enterprise knowledge, and more.\nThe post New and improved: GitHub Copilot harness, agent skills, and richer context appeared first on Microsoft Copilot Blog.",
+        "source": "Jason Moore",
+        "product": "Copilot Studio",
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-github-copilot-harness-agent-skills-and-richer-context/",
+        "date": "2026-09-02T17:30:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Turbocharge your canvas development with the canvas authoring agent plugin – now generally available!",
         "summary": "Canvas apps agentic coauthoring is now generally available Today we’re excited to announce a major milestone for makers: canvas apps coauthoring with agents is now generally available.\nThe post Turbocharge your canvas development with the canvas authoring agent plugin – now generally available! appeared first on Microsoft Power Platform Blog.",
         "source": "Tasha Scott",
@@ -4141,6 +4078,24 @@
         "isNew": true
       },
       {
+        "title": "Extending agentic Microsoft Dynamics 365 Sales with MCP",
+        "summary": "MCP extends Dynamics 365 Sales agents with external data, tools, and actions, helping connect sales processes across business systems.\nThe post Extending agentic Microsoft Dynamics 365 Sales with MCP appeared first on Microsoft Copilot Blog.",
+        "source": "Mike Morton",
+        "product": "Copilot Studio",
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/07/21/extending-agentic-microsoft-dynamics-365-sales-with-mcp/",
+        "date": "2026-07-21T19:20:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "Building reliable voice agents: A practical guide",
+        "summary": "Learn how to design AI voice agents that handle real conversations, stay reliable under pressure, and scale from prototype to production.\nThe post Building reliable voice agents: A practical guide appeared first on Microsoft Copilot Blog.",
+        "source": "Jamie Flores",
+        "product": "Copilot Studio",
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/building-reliable-voice-agents-a-practical-guide/",
+        "date": "2026-06-25T16:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Meet the Agent Academy Hackathon Winners",
         "summary": "From May 12 to June 2, 2026, builders from around the world put their Agent Academy learning to the test by designing, building, and shipping real, working AI agents with Copilot Studio. After two weeks of judging, we’re thrilled to announce the Agent Academy Hackathon winners. 🏆 The Winners Recruit Track The Recruit track is […]\nThe post Meet the Agent Academy Hackathon Winners appeared first on Power Platform Developer Blog.",
         "source": "April Dunnam",
@@ -4150,12 +4105,66 @@
         "isNew": true
       },
       {
+        "title": "Who evaluates the evaluators? The data science behind agent evals",
+        "summary": "An inside look at the data science and evaluation systems helping teams improve agent quality at scale in Copilot Studio.\nThe post Who evaluates the evaluators? The data science behind agent evals appeared first on Microsoft Copilot Blog.",
+        "source": "Dikla Dotan‑Cohen",
+        "product": "Copilot Studio",
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/who-evaluates-the-evaluators-the-data-science-behind-agent-evals/",
+        "date": "2026-06-11T16:00:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "Frontier Tuning: Teaching AI to work the way you do",
+        "summary": "Frontier Tuning introduces a new way to tune AI agents around your organization’s workflows, internal knowledge, and compliance safeguards.\nThe post Frontier Tuning: Teaching AI to work the way you do appeared first on Microsoft Copilot Blog.",
+        "source": "Ranveer Chandra",
+        "product": "Copilot Studio",
+        "url": "https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-teaching-ai-to-work-the-way-you-do/",
+        "date": "2026-06-02T17:00:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "Mistral joins Copilot Studio’s growing lineup of model providers",
+        "summary": "Copilot Studio adds Mistral Medium 3.5, expanding model choice with in‑region data control, strong multilingual performance, and admin governance.\nThe post Mistral joins Copilot Studio’s growing lineup of model providers appeared first on Microsoft Copilot Blog.",
+        "source": "Ben Appleby",
+        "product": "Copilot Studio",
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/mistral-joins-copilot-studios-growing-lineup-of-model-providers/",
+        "date": "2026-05-28T08:45:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "New and improved: Computer-using agents, a new workflows experience, and real-time voice experiences",
+        "summary": "Learn what's new in Copilot Studio, May 2026: computer-using agents are now generally available, plus redesigned workflows and Work IQ extensibility.\nThe post New and improved: Computer-using agents, a new workflows experience, and real-time voice experiences appeared first on Microsoft Copilot Blog.",
+        "source": "Nitasha Chopra",
+        "product": "Copilot Studio",
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-computer-using-agents-a-new-workflows-experience-and-real-time-voice-experiences/",
+        "date": "2026-05-26T16:00:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "The in-depth guide to managing real-time voice agents at scale",
+        "summary": "Explore an in-depth guide to managing customer-facing real-time voice agents with Copilot Studio, from governance foundations to production readiness.\nThe post The in-depth guide to managing real-time voice agents at scale appeared first on Microsoft Copilot Blog.",
+        "source": "Microsoft Copilot Studio Team",
+        "product": "Copilot Studio",
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/the-in-depth-guide-to-managing-real-time-voice-agents-at-scale/",
+        "date": "2026-05-19T16:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Power Fx: User Defined Types Generally Available",
         "summary": "User Defined Types (UDTs) are now generally available! As of Power Apps Studio version 3.26044, UDTs are enabled by default for new apps and can be enabled for existing apps under Settings > Updates > New > User-Defined types.\nThe post Power Fx: User Defined Types Generally Available appeared first on Microsoft Power Platform Blog.",
         "source": "Greg Lindhorst",
         "product": "Power Apps",
         "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/power-fx-user-defined-types-generally-available/",
         "date": "2026-05-13T18:59:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "New and improved: Agent governance, intelligent workflows, and connected app experiences",
+        "summary": "See what's new in Copilot Studio, April 2026: updates to workflows, increased control over agent operations, and an expanded agent usage estimator.\nThe post New and improved: Agent governance, intelligent workflows, and connected app experiences appeared first on Microsoft Copilot Blog.",
+        "source": "Nitasha Chopra",
+        "product": "Copilot Studio",
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-agent-governance-intelligent-workflows-and-connected-app-experiences/",
+        "date": "2026-05-11T16:00:00.000Z",
         "isNew": true
       },
       {
@@ -4239,7 +4248,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-ba53be36-59b0-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -4250,7 +4259,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-b693a00d-5eb0-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -4261,7 +4270,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-9d8a208b-5eb0-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -4272,7 +4281,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-5952a1c1-60b0-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -4283,7 +4292,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-a1ffca4a-6cb9-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4294,7 +4303,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-b6d8618b-08a2-f111-b8db-000d3a3ad591",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4305,7 +4314,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-d05b40b6-77b3-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -4316,7 +4325,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-36015cfc-2bb4-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -4327,7 +4336,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-db16cf39-2cb4-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -4338,7 +4347,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-1006b113-9eba-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -4349,7 +4358,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-d2e07536-32b3-f011-bbd3-00224808fcf0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -4360,7 +4369,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-fa9df8b5-f6bb-f011-bbd2-0022480a2ecf",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4371,7 +4380,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-a89ad580-f7bb-f011-bbd2-0022480a2ecf",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4382,7 +4391,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-997c6d53-51ad-f111-aaab-6045bd041c54",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -4393,7 +4402,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-d327a257-51ad-f111-aaab-6045bd041d32",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -4404,7 +4413,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-174dbee0-534a-f111-bec7-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4415,7 +4424,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-02c73718-e24a-f111-bec7-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -4426,7 +4435,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-9bfc47ce-094d-f111-bec7-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -4437,7 +4446,7 @@
         "product": "Administration, Governance and Security",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-2aaf1457-96b0-f111-aaab-70a8a59cbbb7",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -4448,7 +4457,7 @@
         "product": "Administration, Governance and Security",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-8e73b44d-97b0-f111-aaab-70a8a59cbbb7",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -4459,7 +4468,7 @@
         "product": "Administration, Governance and Security",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity#plan-119b19a6-70ed-f111-84e7-e4fade55d2b0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2027",
         "isNew": true
       },
@@ -4470,7 +4479,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-f152e5fd-1fbf-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -4481,7 +4490,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-e5bc7caf-294e-f111-bec7-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -4492,7 +4501,7 @@
         "product": "Data Engineering",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-11fd2c23-e28c-ef11-ac21-00224804e9b4",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -4503,7 +4512,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-74116db5-95ba-f011-bbd3-00224808fcf0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4514,7 +4523,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-ac3295f6-95ba-f011-bbd3-00224808fcf0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4525,7 +4534,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-399f07f8-96ba-f011-bbd3-00224808fcf0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4536,7 +4545,7 @@
         "product": "Data Engineering",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-1a98d2aa-7bba-f011-bbd2-0022480a2ecf",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4547,7 +4556,7 @@
         "product": "Data Engineering",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-bfd0bc17-7dba-f011-bbd2-0022480a2ecf",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -4558,7 +4567,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-bf9882f5-2c93-ef11-ac21-0022480ad80e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -4569,7 +4578,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-a90a75b3-6753-f111-bec7-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4580,7 +4589,7 @@
         "product": "Data Engineering",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-f5495e72-de01-f111-8406-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -4591,7 +4600,7 @@
         "product": "Data Engineering",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-f4f6862a-e001-f111-8406-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -4602,7 +4611,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-ec2baae9-c33e-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4613,7 +4622,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-9c1813a3-c43e-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4624,7 +4633,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-14254506-0f3f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -4635,7 +4644,7 @@
         "product": "Data Engineering",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-fe489766-3350-f111-bec7-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -4646,7 +4655,7 @@
         "product": "Data Engineering",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-add43c89-3350-f111-bec7-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -4657,7 +4666,7 @@
         "product": "Data Engineering",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-f0f360ab-3350-f111-bec7-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -4668,7 +4677,7 @@
         "product": "Data Engineering",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-71469140-3550-f111-bec7-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -4679,7 +4688,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-97bef576-3550-f111-bec7-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4690,7 +4699,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-b8bed2a5-5943-f111-88b5-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4701,7 +4710,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-3665d185-5b43-f111-88b5-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -4712,7 +4721,7 @@
         "product": "Data Engineering",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-a3c892bc-d7b2-f111-aaab-70a8a59cbac4",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -4723,7 +4732,7 @@
         "product": "Data Engineering",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering#plan-63bc9274-98eb-f111-84e7-e4fade55d2f2",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -4734,7 +4743,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-4d357606-ef9d-f011-b41c-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4745,7 +4754,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-34eb80a4-c49a-f011-b4cc-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4756,7 +4765,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-fb27d618-16b1-f011-bbd3-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4767,7 +4776,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-45a4fc04-9ab3-f011-bbd3-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -4778,7 +4787,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-cdc7d144-f9d6-ee11-9079-000d3a310f67",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -4789,7 +4798,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-34a3246d-5921-f011-9989-000d3a329ecb",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -4800,7 +4809,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-ac18ff0a-9f06-ef11-9f89-000d3a33ff0b",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4811,7 +4820,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-d1f84414-4621-f011-998a-000d3a341dd9",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4822,7 +4831,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-7927f977-b6f8-f111-a2ce-000d3a34435c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -4833,7 +4842,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-385260b0-5b07-ef11-9f89-000d3a34b75c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -4844,7 +4853,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-9da9331f-5629-f111-8341-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4855,7 +4864,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-603ac87e-3135-f111-88b4-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4866,7 +4875,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-5c4c10cd-5063-f111-a826-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4877,7 +4886,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-61b44f7d-5163-f111-a826-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4888,7 +4897,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-e64919b9-5163-f111-a826-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4899,7 +4908,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-fbf626c8-726a-f111-a826-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -4910,7 +4919,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-befaeef2-736a-f111-a826-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4921,7 +4930,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-78a9449f-c85e-f111-a826-000d3a366c85",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -4932,7 +4941,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-d5aeaf0b-2701-f111-8406-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4943,7 +4952,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-6d0c6c98-1b32-f111-88b4-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -4954,7 +4963,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-809be74d-1c32-f111-88b4-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4965,7 +4974,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-d9063ae9-1c32-f111-88b4-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -4976,7 +4985,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-eed6fd49-4461-f111-a826-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4987,7 +4996,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-138f1e38-7d63-f111-a826-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -4998,7 +5007,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-1f2fe2c0-3535-f111-88b3-000d3a376c0f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -5009,7 +5018,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-6693ef43-ee7e-f111-ab0f-000d3a5a7aa2",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5020,7 +5029,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-37499ba5-5b21-f011-9989-000d3a5b0147",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -5031,7 +5040,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-121655f6-1144-f111-88b5-000d3a5b0273",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -5042,7 +5051,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-da6082f1-1a9e-f011-b41c-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -5053,7 +5062,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-dbee8e7c-c29a-f011-b4cc-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -5064,7 +5073,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-71ffb0dc-c99a-f011-b4cc-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5075,7 +5084,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-422e1a3d-056f-f011-bec2-00224804b6c3",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -5086,7 +5095,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-99108f89-076f-f011-bec2-00224804b6c3",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5097,7 +5106,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-ef14c40e-0a6f-f011-bec2-00224804b6c3",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2027",
         "isNew": true
       },
@@ -5108,7 +5117,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-30f3ad4a-423d-f111-88b5-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5119,7 +5128,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-8943d03e-433d-f111-88b5-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -5130,7 +5139,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-46b875fc-433d-f111-88b5-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -5141,7 +5150,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-895d2725-473d-f111-88b5-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -5152,7 +5161,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-7f75427b-473d-f111-88b5-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -5163,7 +5172,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-a42a4baf-483d-f111-88b5-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5174,7 +5183,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-b918794e-059e-f011-b41c-00224808fcf0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5185,7 +5194,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-78dc21fc-7420-f011-998a-0022480939f0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5196,7 +5205,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-f3579085-8c20-f011-998a-0022480939f0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -5207,7 +5216,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-5f825c8c-6021-f011-998a-0022480939f0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -5218,7 +5227,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-c4e7283e-6821-f011-998a-0022480939f0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -5229,7 +5238,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-f8636911-7191-ef11-ac21-002248098a98",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5240,7 +5249,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-a5261925-3edd-f111-84e8-00224809fcb6",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -5251,7 +5260,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-e4bba09b-d6de-f111-84e8-00224809fcb6",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -5262,7 +5271,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-6c5877d9-d6de-f111-84e8-00224809fcb6",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -5273,7 +5282,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-5c93448a-d7de-f111-84e8-00224809fcb6",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -5284,7 +5293,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-658230d9-d7de-f111-84e8-00224809fcb6",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -5295,7 +5304,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-8ea01c69-98a1-f111-b8db-0022480b837b",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -5306,7 +5315,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-2f052713-3235-f111-88b4-6045bd006301",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -5317,7 +5326,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-89223235-516f-f111-ab0d-6045bd006301",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -5328,7 +5337,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-f98cc7d2-5834-f111-88b4-6045bd00f506",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5339,7 +5348,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-d5fe9cea-e731-f111-88b4-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -5350,7 +5359,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-79c8ba5e-fd3c-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5361,7 +5370,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-e31334da-267e-f111-ab0f-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -5372,7 +5381,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-072d08ee-fd7e-f111-ab0f-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5383,7 +5392,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-6c71cf1a-007f-f111-ab0f-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -5394,7 +5403,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-6c647278-de7f-f111-ab0f-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5405,7 +5414,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-754bc857-509d-f011-b41c-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5416,7 +5425,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-d6e09340-c39d-f011-b41c-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -5427,7 +5436,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-24b8f3c2-c39d-f011-b41c-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5438,7 +5447,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-46139b5a-c49d-f011-b41c-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -5449,7 +5458,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-40ff3bb4-e631-f111-88b4-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -5460,7 +5469,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-57d40a9a-3335-f111-88b4-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5471,7 +5480,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-8ed33294-5a38-f111-88b5-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5482,7 +5491,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-5f7283fd-e03c-f111-88b5-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5493,7 +5502,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-98a73759-e13c-f111-88b5-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -5504,7 +5513,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-35473b7a-e33c-f111-88b5-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5515,7 +5524,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-07513d58-4161-f111-a826-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5526,7 +5535,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-e7abebd0-9aa5-f111-b8dd-6045bd0194ef",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -5537,7 +5546,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-040fd657-b2a8-f111-b8dd-6045bd019dcf",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5548,7 +5557,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-e3d18480-b4a8-f111-b8dd-6045bd019f33",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5559,7 +5568,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-97d41049-3e9b-f111-b8db-6045bd02b663",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5570,7 +5579,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-385d42a4-419b-f111-b8db-6045bd02b663",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5581,7 +5590,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-b280a60f-4e9b-f111-b8db-6045bd02b663",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5592,7 +5601,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-c899806a-4e9b-f111-b8db-6045bd02b663",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5603,7 +5612,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-ecdec705-121b-f011-9989-6045bd03a542",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -5614,7 +5623,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-d573bd24-ee7e-f111-ab0f-6045bd08179b",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5625,7 +5634,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-defc6e3d-9533-f111-88b4-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -5636,7 +5645,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-9209ff64-9633-f111-88b4-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5647,7 +5656,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-478cfce8-9633-f111-88b4-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5658,7 +5667,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-2d795c03-a033-f111-88b4-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5669,7 +5678,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-9f5f0427-5b38-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5680,7 +5689,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-a83463e5-6038-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5691,7 +5700,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-11c809b6-6563-f111-a826-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -5702,7 +5711,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-f8f739d4-b850-f111-bec7-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5713,7 +5722,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-7a722b30-6dc2-f111-aaad-70a8a5b194d8",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -5724,7 +5733,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-9cc12116-6ec2-f111-aaad-70a8a5b194d8",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -5735,7 +5744,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-2650603c-6fc2-f111-aaad-70a8a5b194d8",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -5746,7 +5755,7 @@
         "product": "Data Factory",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-d1fca7f4-6fc2-f111-aaad-70a8a5b194d8",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -5757,7 +5766,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-f17f97e3-70c2-f111-aaad-70a8a5b194d8",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -5768,7 +5777,7 @@
         "product": "Data Factory",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datafactory#plan-9f3c0884-71c2-f111-aaad-70a8a5b194d8",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -5779,7 +5788,7 @@
         "product": "Data Science",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datascience#plan-75004e12-2158-f111-bec7-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2027",
         "isNew": true
       },
@@ -5790,7 +5799,7 @@
         "product": "Data Science",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datascience#plan-761be85d-2358-f111-bec7-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2027",
         "isNew": true
       },
@@ -5801,7 +5810,7 @@
         "product": "Data Science",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datascience#plan-57c0f1aa-2358-f111-bec7-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5812,7 +5821,7 @@
         "product": "Data Science",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datascience#plan-39e50387-3c53-f111-bec7-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -5823,7 +5832,7 @@
         "product": "Data Science",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datascience#plan-be5a72e9-3c53-f111-bec7-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -5834,7 +5843,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-d153a715-e29d-f011-b41c-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -5845,7 +5854,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-725ed67e-0495-f011-b4cc-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5856,7 +5865,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-aceeae17-dfb8-f011-bbd3-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -5867,7 +5876,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-c57ad776-e3b8-f011-bbd3-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -5878,7 +5887,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-9b0e4fae-ecb8-f011-bbd3-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -5889,7 +5898,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-ce7f2f21-9421-f011-9989-000d3a302e4a",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -5900,7 +5909,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-e75dc0ae-3722-f011-9989-000d3a302e4a",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5911,7 +5920,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-f4c0ce02-2e61-f011-bec2-000d3a302e4a",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5922,7 +5931,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-9d7d9b3d-0d77-f011-b4cb-000d3a329ecb",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -5933,7 +5942,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-f151890c-74ed-f011-8544-000d3a33bffb",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -5944,7 +5953,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-af276605-e9b8-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -5955,7 +5964,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-d0e74e09-322e-f111-88b4-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -5966,7 +5975,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-c5a0b4cb-322e-f111-88b4-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -5977,7 +5986,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-9185ea8e-342e-f111-88b4-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -5988,7 +5997,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-6b398705-1970-f111-ab0d-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -5999,7 +6008,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-a037d13b-a84d-f111-bec6-000d3a376c0f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -6010,7 +6019,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-e943c699-fca0-f111-b8db-000d3a3ad657",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -6021,7 +6030,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-ce1edca4-aa9f-f111-b8db-000d3a3ad8c1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -6032,7 +6041,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-b7e155c6-94bf-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -6043,7 +6052,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-5f0a14b7-1d3c-f111-88b5-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -6054,7 +6063,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-511823c2-744d-f111-bec7-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6065,7 +6074,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-b5227d15-874d-f111-bec7-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -6076,7 +6085,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-512eea0a-39bf-f011-bbd3-00224808fcf0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -6087,7 +6096,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-e240d768-fc21-f011-998a-0022480939f0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -6098,7 +6107,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-dfb17dba-0d22-f011-998a-0022480939f0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -6109,7 +6118,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-5cd4b9a0-1322-f011-998a-0022480939f0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -6120,7 +6129,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-d7c986cd-1322-f011-998a-0022480939f0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -6131,7 +6140,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-edb33b5b-7f5d-f011-bec2-0022480939f0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -6142,7 +6151,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-19c79bf9-a6ec-f011-8544-002248096d54",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6153,7 +6162,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-aa94dc1e-14b9-f011-bbd2-0022480a2ecf",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6164,7 +6173,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-49ca9d78-7cd1-f111-a059-0022480a4051",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -6175,7 +6184,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-e45e0d20-dfb8-f011-bbd3-0022480b30e4",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6186,7 +6195,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-850cf325-573f-f111-88b5-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6197,7 +6206,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-7ebaa322-593f-f111-88b5-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6208,7 +6217,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-efc9cb1a-4597-f011-b4cc-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6219,7 +6228,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-be6cef7e-4597-f011-b4cc-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6230,7 +6239,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-a59cad5e-ddb8-f011-bbd3-6045bd05dd14",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6241,7 +6250,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-bb7de14c-ebb8-f011-bbd3-6045bd05dd14",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -6252,7 +6261,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-be34d186-0cb9-f011-bbd3-6045bd05dd14",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -6263,7 +6272,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-d58f4693-ca80-ef11-ac21-6045bd062aa2",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6274,7 +6283,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-bfd72f56-e13c-f111-88b5-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -6285,7 +6294,7 @@
         "product": "Data Warehouse",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-c418b243-333f-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6296,7 +6305,7 @@
         "product": "Data Warehouse",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse#plan-c287226c-6ec2-f111-aaad-70a8a5b19412",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -6307,7 +6316,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-a5e7e388-2eba-f011-bbd3-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6318,7 +6327,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-11114dc9-41ba-f011-bbd3-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6329,7 +6338,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-74c64750-0a4f-f111-bec7-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -6340,7 +6349,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-76396892-86db-f011-8544-000d3a3b0571",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6351,7 +6360,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-aac8c150-b4b9-f011-bbd2-0022480a2ecf",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6362,7 +6371,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-ffb33b61-f380-f111-ab0f-6045bd00f506",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6373,7 +6382,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-a01bdd91-f480-f111-ab0f-6045bd00f506",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6384,7 +6393,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-5616e2fd-bd49-f111-bec6-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6395,7 +6404,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-75a4fb7b-8452-f111-bec6-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6406,7 +6415,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-fbee65ff-2b8b-f111-ab0f-6045bd03ee11",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -6417,7 +6426,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-50289248-632c-f111-88b4-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -6428,7 +6437,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-44beb659-642c-f111-88b4-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -6439,7 +6448,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-72fd68d2-642c-f111-88b4-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -6450,7 +6459,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-ca270588-652c-f111-88b4-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -6461,7 +6470,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-79538350-662c-f111-88b4-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6472,7 +6481,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-c5945cb2-662c-f111-88b4-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6483,7 +6492,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-3039617f-f9f5-f011-8406-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6494,7 +6503,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-8718f950-76b0-f111-aaab-70a8a59cb855",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -6505,7 +6514,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-b682daa3-eeb0-f111-aaab-70a8a59cba8f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -6516,7 +6525,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-97387551-49e6-f111-84e7-e4fade55d2a0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -6527,7 +6536,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-9696e3bc-49e6-f111-84e7-e4fade55d2a0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -6538,7 +6547,7 @@
         "product": "Fabric Developer Experiences",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences#plan-4739d37b-41e7-f111-84e7-e4fade55d2a0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -6549,7 +6558,7 @@
         "product": "Fabric Ecosystem",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricecosystem#plan-96ce85f7-2101-f111-8406-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6560,7 +6569,7 @@
         "product": "Fabric Ecosystem",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricecosystem#plan-d6f8f431-d3b5-f011-bbd2-0022480a2ecf",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6571,7 +6580,7 @@
         "product": "Fabric Ecosystem",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricecosystem#plan-6a3dbbe1-9d00-f111-8406-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6582,7 +6591,7 @@
         "product": "Fabric Ecosystem",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricecosystem#plan-ce1e0ca7-2070-f111-ab0d-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6593,7 +6602,7 @@
         "product": "Fabric Ecosystem",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=fabricecosystem#plan-6776491d-2170-f111-ab0d-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6604,7 +6613,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-b126ea44-39d5-f011-8544-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6615,7 +6624,7 @@
         "product": "IQ",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-419cfd8b-face-f011-bbd3-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2027",
         "isNew": true
       },
@@ -6626,7 +6635,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-d52b1f9e-3e40-f111-88b4-000d3a308b7b",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6637,7 +6646,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-e52b1f9e-3e40-f111-88b4-000d3a308b7b",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6648,7 +6657,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-69db5ef2-7f01-f111-8406-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -6659,7 +6668,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-e7719142-2202-f111-8406-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6670,7 +6679,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-ad7276d3-2202-f111-8406-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6681,7 +6690,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-3fc4034c-2302-f111-8406-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6692,7 +6701,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-2365a2ad-2302-f111-8406-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6703,7 +6712,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-a23feddf-2302-f111-8406-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6714,7 +6723,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-fc241721-2402-f111-8406-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.338Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6725,7 +6734,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-2241e980-2402-f111-8406-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6736,7 +6745,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-bf4b5edc-820b-f111-8406-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -6747,7 +6756,7 @@
         "product": "IQ",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-8a059230-3855-f111-bec7-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2027",
         "isNew": true
       },
@@ -6758,7 +6767,7 @@
         "product": "IQ",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-2a543dc3-74db-f011-8544-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -6769,7 +6778,7 @@
         "product": "IQ",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-50f83e60-1f40-f111-88b5-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2027",
         "isNew": true
       },
@@ -6780,7 +6789,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-1bfc0233-f9ce-f011-bbd3-0022480a2ecf",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6791,7 +6800,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-675ce012-f144-f111-88b5-6045bd006301",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6802,7 +6811,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-e7ec864d-0a03-f111-8406-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6813,7 +6822,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-c0831fd2-0a03-f111-8406-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6824,7 +6833,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-ccbc18bb-0b03-f111-8406-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6835,7 +6844,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-dbfb5522-a703-f111-8406-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6846,7 +6855,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-53e80eeb-efce-f011-bbd3-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6857,7 +6866,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-18c74921-f1ce-f011-bbd3-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6868,7 +6877,7 @@
         "product": "IQ",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-4b58794a-1de5-f111-84e8-6045bd0187f7",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -6879,7 +6888,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-7ec29e0d-ad9d-f111-b8db-6045bd02b667",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6890,7 +6899,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-fb80b772-83ac-f111-aaab-6045bd04129f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6901,7 +6910,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-23d35747-b3ac-f111-aaab-70a8a5af0ad7",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -6912,7 +6921,7 @@
         "product": "IQ",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=iq#plan-c5b062b1-b8e6-4319-af42-c9369ccd032a",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -6923,7 +6932,7 @@
         "product": "OneLake",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-25d26f63-36b3-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -6934,7 +6943,7 @@
         "product": "OneLake",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-4b2b2d21-2eba-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6945,7 +6954,7 @@
         "product": "OneLake",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-b1f0bc28-efba-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6956,7 +6965,7 @@
         "product": "OneLake",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-bc53aecb-f0ba-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6967,7 +6976,7 @@
         "product": "OneLake",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-bd4e72ca-f2ba-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -6978,7 +6987,7 @@
         "product": "OneLake",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-b3262a41-1a40-f111-88b4-000d3a376c0f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -6989,7 +6998,7 @@
         "product": "OneLake",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-70f85dde-1a40-f111-88b4-000d3a376c0f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7000,7 +7009,7 @@
         "product": "OneLake",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-e48ce514-09b9-f011-bbd3-000d3a5972d8",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7011,7 +7020,7 @@
         "product": "OneLake",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-5d44c899-f7d1-f011-bbd3-00224808fcf0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7022,7 +7031,7 @@
         "product": "OneLake",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-dd026247-931f-f011-998a-0022480939f0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -7033,7 +7042,7 @@
         "product": "OneLake",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-5446bfac-7c90-ef11-ac21-002248098a98",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7044,7 +7053,7 @@
         "product": "OneLake",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-894a1ab7-bbcf-f111-a059-0022480a4ef9",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -7055,7 +7064,7 @@
         "product": "OneLake",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-5bcae213-57d1-f111-a059-0022480a4ef9",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -7066,7 +7075,7 @@
         "product": "OneLake",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-b99d1d6c-103f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7077,7 +7086,7 @@
         "product": "OneLake",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-c265c7b8-09b9-f011-bbd3-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7088,7 +7097,7 @@
         "product": "OneLake",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-f5e0f66e-63e4-f111-84e8-6045bd018eb6",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -7099,7 +7108,7 @@
         "product": "OneLake",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-71757b56-6bf2-f111-84e9-6045bd033c2e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -7110,7 +7119,7 @@
         "product": "OneLake",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=onelake#plan-7d974ea6-c7c3-f111-aaaf-70a8a5b194a9",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -7121,7 +7130,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-e586fbe4-1b02-f111-8406-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7132,7 +7141,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-8d8565f4-b5bb-f111-aaad-000d3a373559",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -7143,7 +7152,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-7c2e515a-b6bb-f111-aaad-000d3a373559",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -7154,7 +7163,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-0133b7a1-b6bb-f111-aaad-000d3a373559",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -7165,7 +7174,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-4ffd1a22-b7bb-f111-aaad-000d3a373559",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -7176,7 +7185,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-e8617575-b7bb-f111-aaad-000d3a373559",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -7187,7 +7196,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-05972e72-b8bb-f111-aaad-000d3a373559",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -7198,7 +7207,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-a1de82b7-b8bb-f111-aaad-000d3a373559",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -7209,7 +7218,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-8cdaf195-c4c4-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7220,7 +7229,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-a5e3a618-146f-f111-ab0d-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7231,7 +7240,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-735659bf-146f-f111-ab0d-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7242,7 +7251,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-df66c8a5-d46f-f111-ab0d-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -7253,7 +7262,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-8b284de2-eb5a-f111-bec7-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7264,7 +7273,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-2774e8e2-ed5a-f111-bec7-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7275,7 +7284,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-d069ec35-02a1-f111-b8db-000d3a3ad657",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7286,7 +7295,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-389a9a25-5ca2-f111-b8db-000d3a3ad841",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7297,7 +7306,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-4121c862-f89f-f111-b8db-000d3a3adc9b",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -7308,7 +7317,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-10e2a1c0-d664-f111-a826-000d3a5a7aa2",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7319,7 +7328,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-48ffc4ba-fa13-f111-8406-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7330,7 +7339,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-58e4e1b5-83c5-f011-bbd3-00224808fcf0",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -7341,7 +7350,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-b18efefe-e55a-f111-bec7-6045bd006301",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7352,7 +7361,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-4eb2c1c2-41c4-f011-bbd3-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7363,7 +7372,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-6ebbadfc-1dc5-f011-bbd3-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7374,7 +7383,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-92a6448b-20c5-f011-bbd3-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7385,7 +7394,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-794f705f-21c5-f011-bbd3-6045bd00f9db",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7396,7 +7405,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-e48e6300-9a33-f111-88b4-6045bd00fc61",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7407,7 +7416,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-7351cde9-979a-f111-b8db-6045bd02b667",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7418,7 +7427,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-c70db653-4d92-ef11-ac21-6045bd062aa2",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7429,7 +7438,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-c897392a-504e-f111-bec7-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7440,7 +7449,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-653e4f5f-d01f-f111-8341-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7451,7 +7460,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-aa43ab07-d11f-f111-8341-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7462,7 +7471,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-3e7a7252-d11f-f111-8341-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7473,7 +7482,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-a7e979a9-d11f-f111-8341-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7484,7 +7493,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-853c11fa-d11f-f111-8341-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7495,7 +7504,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-ba851f2d-d21f-f111-8341-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -7506,7 +7515,7 @@
         "product": "Power BI",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-15b7fc3d-d31f-f111-8341-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -7517,7 +7526,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-e326538e-d31f-f111-8341-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -7528,7 +7537,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-6cda5cd3-d31f-f111-8341-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -7539,7 +7548,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-b0dea050-a0af-f111-aaab-70a8a59cb884",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -7550,7 +7559,7 @@
         "product": "Power BI",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=powerbi#plan-22187e7b-a1af-f111-aaab-70a8a59cb884",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -7561,7 +7570,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-816ee551-33a5-f011-bbd3-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -7572,7 +7581,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-9493500e-e1ce-f011-bbd3-000d3a30273e",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7583,7 +7592,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-6c8b596e-0c71-f011-bec2-000d3a329ecb",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7594,7 +7603,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-34fd093e-e9f7-f111-a2ce-000d3a34471f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -7605,7 +7614,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-60246c0e-762f-f011-8c4d-000d3a34671f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -7616,7 +7625,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-79338ca9-bd3f-f111-88b5-000d3a36696c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -7627,7 +7636,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-a9abe16a-7faf-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -7638,7 +7647,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-143d1e3b-84bb-f011-bbd3-000d3a3740cc",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7649,7 +7658,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-c3efddcb-c0fb-f011-8406-000d3a376137",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -7660,7 +7669,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-766c85a9-a100-f111-8406-000d3a376c0f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7671,7 +7680,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-d96c5a85-a200-f111-8406-000d3a376c0f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7682,7 +7691,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-ffd42d88-e631-f111-88b3-000d3a376c0f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7693,7 +7702,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-a1bbb828-e731-f111-88b3-000d3a376c0f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7704,7 +7713,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-61963fc1-c6f0-f011-8407-000d3a3ac4a5",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -7715,7 +7724,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-83351219-da49-f111-bec7-000d3a5b0273",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -7726,7 +7735,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-1dbe5728-0aa4-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7737,7 +7746,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-403b7b13-0ca4-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -7748,7 +7757,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-2f67bbdd-cda4-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7759,7 +7768,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-ddb75e86-23a6-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7770,7 +7779,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-cde82016-24a6-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -7781,7 +7790,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-123d1b43-24a6-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7792,7 +7801,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-b1a70168-24a6-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -7803,7 +7812,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-194d37ea-2aa6-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7814,7 +7823,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-953fb7bc-2ca6-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7825,7 +7834,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-4a7a41b4-e2c0-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7836,7 +7845,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-dc8a0aee-e3c0-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -7847,7 +7856,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-7c18efd5-e4c0-f011-bbd3-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -7858,7 +7867,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-2d60a7e8-b555-f011-877a-00224804ca88",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -7869,7 +7878,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-4c1e5d6a-ff3f-f111-88b5-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -7880,7 +7889,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-0733b6d7-0440-f111-88b5-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -7891,7 +7900,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-76968352-9a41-f111-88b5-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -7902,7 +7911,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-d71ecbb9-9b41-f111-88b5-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7913,7 +7922,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-294ed21d-9d41-f111-88b5-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -7924,7 +7933,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-4ec67f5b-2c82-f111-ab0f-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7935,7 +7944,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-ee5af75d-3f4a-f111-bec7-002248085b3f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -7946,7 +7955,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-28c0d541-e64c-ef11-a317-0022480abf3c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7957,7 +7966,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-92bffcc0-bf04-f111-8406-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -7968,7 +7977,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-5a776051-c004-f111-8406-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -7979,7 +7988,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-3aac4279-ca3d-f111-88b5-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -7990,7 +7999,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-bf0b473d-cb3d-f111-88b5-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -8001,7 +8010,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-53a8b940-263e-f111-88b5-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -8012,7 +8021,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-89eb68a0-263e-f111-88b5-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -8023,7 +8032,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-714d2deb-263e-f111-88b5-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -8034,7 +8043,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-c6846700-9e3e-f111-88b5-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -8045,7 +8054,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-4dc5810b-2040-f111-88b5-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -8056,7 +8065,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-4833aefd-cc53-f111-bec7-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -8067,7 +8076,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-3e080e94-cd53-f111-bec7-6045bd0066ad",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -8078,7 +8087,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-409987af-d649-f111-bec7-6045bd00f506",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -8089,7 +8098,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-c300a8cf-863f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -8100,7 +8109,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-83266d3d-873f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -8111,7 +8120,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-6457e054-8d3f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2027",
         "isNew": true
       },
@@ -8122,7 +8131,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-c2142195-8d3f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -8133,7 +8142,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-f661c4f7-8d3f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -8144,7 +8153,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-17ed2f32-8e3f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -8155,7 +8164,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-eb22e174-8e3f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2027",
         "isNew": true
       },
@@ -8166,7 +8175,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-34fee3ee-8e3f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -8177,7 +8186,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-efd5c877-8f3f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8188,7 +8197,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-e54c5e9c-8f3f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8199,7 +8208,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-246e8c98-903f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -8210,7 +8219,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-fe5f1d37-f13f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -8221,7 +8230,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-767f61ff-f13f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -8232,7 +8241,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-8790f16d-f23f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -8243,7 +8252,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-704213db-f23f-f111-88b5-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -8254,7 +8263,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-233c01f6-ba72-f111-ab0f-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -8265,7 +8274,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-8afe9065-0c74-f111-ab0f-6045bd00f798",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -8276,7 +8285,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-1ded8037-31a7-f111-b8dd-6045bd019a0d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8287,7 +8296,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-f1adc9fb-31a7-f111-b8dd-6045bd019a0d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8298,7 +8307,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-e2e8767a-5df1-f011-8406-6045bd026004",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -8309,7 +8318,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-10d5069c-5df1-f011-8406-6045bd026004",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -8320,7 +8329,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-d1728a35-5ef1-f011-8406-6045bd026004",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -8331,7 +8340,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-b5dc26c3-899a-f111-b8db-6045bd02b37f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8342,7 +8351,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-a697c5aa-c99c-f111-b8db-6045bd02b37f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -8353,7 +8362,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-3253d652-cf9c-f111-b8db-6045bd02b37f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2027",
         "isNew": true
       },
@@ -8364,7 +8373,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-47f596b1-8d9a-f111-b8db-6045bd02b48d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8375,7 +8384,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-8b67aadc-d4f5-f111-84e9-6045bd03380c",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -8386,7 +8395,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-1091ba5c-d78a-f111-ab0f-6045bd03ee11",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8397,7 +8406,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-4ec2618a-d849-f111-bec7-6045bd0a886d",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8408,7 +8417,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-136ee5c3-d63d-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8419,7 +8428,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-d9ba17dc-d73d-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -8430,7 +8439,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-0ba4b543-d83d-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -8441,7 +8450,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-c8df0463-d93d-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -8452,7 +8461,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-452a8734-da3d-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -8463,7 +8472,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-ddd81a72-da3d-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8474,7 +8483,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-d0437aab-da3d-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8485,7 +8494,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-e5e1c2f8-e640-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -8496,7 +8505,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-38e581bb-4541-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q2 2026",
         "isNew": true
       },
@@ -8507,7 +8516,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-3ee3efc1-4641-f111-88b5-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8518,7 +8527,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-a144449e-0780-f111-ab0f-6045bd0a8ec1",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8529,7 +8538,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-7d228f84-97b0-f111-aaab-70a8a59cb3e2",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2026",
         "isNew": true
       },
@@ -8540,7 +8549,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-0629b688-97b0-f111-aaab-70a8a59cba86",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8551,7 +8560,7 @@
         "product": "Real-Time Intelligence",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-fa80d3f3-0e98-f111-8075-70a8a5aee129",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8562,7 +8571,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-b3544bc9-afb7-f111-aaab-7ced8d70b853",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -8573,7 +8582,7 @@
         "product": "Real-Time Intelligence",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence#plan-e15d3bcf-0db6-f111-aaab-7ced8d70bf41",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q3 2027",
         "isNew": true
       },
@@ -8584,7 +8593,7 @@
         "product": "SQL database",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase#plan-744ac485-321d-f011-9989-000d3a302e4a",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q4 2026",
         "isNew": true
       },
@@ -8595,7 +8604,7 @@
         "product": "SQL database",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase#plan-49834652-a41b-f011-9989-000d3a34671f",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -8606,7 +8615,7 @@
         "product": "SQL database",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase#plan-1970e369-b3d6-f011-8544-000d3a5b0efa",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q2 2026",
         "isNew": true
       },
@@ -8617,7 +8626,7 @@
         "product": "SQL database",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase#plan-7ae96023-9ddf-f111-84e8-00224809f154",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -8628,7 +8637,7 @@
         "product": "SQL database",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase#plan-61e4ab87-eeb1-f111-aaab-70a8a59cbac4",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "previewDate": "Q1 2027",
         "isNew": true
       },
@@ -8639,7 +8648,7 @@
         "product": "SQL database",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase#plan-0ba89ee5-81b3-f111-aaab-70a8a59cbac4",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -8650,7 +8659,7 @@
         "product": "SQL database",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase#plan-f52bbc7f-0fb1-f111-aaab-70a8a59cbbb7",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8661,7 +8670,7 @@
         "product": "SQL database",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase#plan-90151c44-1db1-f111-aaab-70a8a59cbbb7",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       },
@@ -8672,7 +8681,7 @@
         "product": "SQL database",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase#plan-afcd2c3d-5bb2-f111-aaab-70a8a5afd4dd",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -8683,7 +8692,7 @@
         "product": "SQL database",
         "status": "Planned",
         "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase#plan-6b6fb3b9-b1b6-f111-aaab-7ced8d70b9bd",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q1 2027",
         "isNew": true
       },
@@ -8694,7 +8703,7 @@
         "product": "SQL database",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase#plan-009295f2-84b6-f111-aaab-7ced8d70bb60",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q4 2026",
         "isNew": true
       },
@@ -8705,7 +8714,7 @@
         "product": "SQL database",
         "status": "Try Now",
         "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase#plan-2dae2810-6cb7-f111-aaab-7ced8d70bf41",
-        "date": "2026-12-16T01:46:57.831Z",
+        "date": "2026-12-16T16:31:26.339Z",
         "gaDate": "Q3 2026",
         "isNew": true
       }
